@@ -1,3 +1,3 @@
 The cookbook in `analysis3-19.04` is not compatible with previous versions. This page lists some of the changes needed to migrate old notebooks to the new cookbook.
 
-- Replace `cc.get_nc_variable` with `cc.querying.getvar`, add the session as the third argument, remove the .nc filename argument (or put it after the session as an `ncfile` argument), and also remove any `op`, `use_bag` and `use_cache` arguments
+- Replace `cc.get_nc_variable` with `cc.querying.getvar`, add the session as the third argument, insert `ncfile=` before the .nc filename argument (or remove the .nc filename argument, though this could potentially cause problems), and also remove any `op`, `use_bag` and `use_cache` arguments
