@@ -7,4 +7,4 @@ The cookbook in `analysis3-19.04` has some problems, so `analysis3-19.07` or lat
 To use the new cookbook in your jupyter notebook,
 1. Switch to the `analysis3-19.07` kernel (or later).
 2. Add `session = cc.database.create_session()` somewhere near the beginning of the notebook (before any other `cc.*` commands).
-3. Replace `cc.get_nc_variable` with `cc.querying.getvar`, add `session` as the third argument, insert `ncfile=` before the .nc filename argument (or remove the .nc filename argument, though this could potentially cause problems), and also remove any `op`, `use_bag` or `use_cache` arguments.
+3. Replace `cc.get_nc_variable` with `cc.querying.getvar`, add `session` as the third argument, insert `ncfile=` before the .nc filename argument (or remove the .nc filename argument, though this could potentially cause [problems](https://github.com/COSIMA/cosima-cookbook/issues/137)), and also remove any `op`, `use_bag` or `use_cache` arguments.
