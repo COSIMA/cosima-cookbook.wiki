@@ -17,7 +17,15 @@ After those 3 commands the variable `u` should contain a dataset of zonal veloci
 
 Ok, so I said it was easy, but there are always tedious technical details that tend to trip people up.
 
+## Prerequisites
+
+1. An account at NCI: see the [NCI documentation for creating an account](https://opus.nci.org.au/display/Help/How+to+create+an+NCI+user+account) if you don't have one. Note you will need to join a project with a compute allocation. If you don't know what project is appropriate you will need to seek help from your local group or IT support, and if that isn't available see [Trouble-Shooting](#trouble-shooting) below
+
+2. Connect to required projects: there are a number of projects that are required to access the Cookbook, the databases and the data that is indexed by the databases. The required projects are `ik11`, `cj50`, `jk72` the `hh5`. See [NCI documentation for how to connect to a project](https://opus.nci.org.au/display/Help/How+to+connect+to+a+project).
+
 To help with this there is a COSIMA-recipes repository with lots of cool and useful information on how to get up and running, find the data you want to load and then help with writing your excellent scientific analyses.
+
+## Running COSIMA Recipes at NCI
 
 Follow these steps:
 
@@ -38,3 +46,15 @@ If you are finding it hard that might due to for a number of reasons:
 - there is a bug
 - you're doing something wrong
 
+You can check if you've hit a known bug, or a corner case that is not well documented by searching for your error in [the issues](https://github.com/COSIMA/cosima-cookbook/issues). Best to include open **and** closed issues, as your problem might not have been fixed correctly, or the bug resurfaced under different circumstances. You can also search the [ACCESS-Hive Forum](https://forum.access-hive.org.au) in case a similar bug or problem has been referenced, and solved, there.
+
+Note that most of the reasons above *are not your fault*, and we certainly want to make sure bugs are fixed, or out of date or insufficiently clear documentation is fixed.
+
+## How can you get help if you do have problems and can't find a solution yourself?
+
+- Create an issue in the COSIMA Cookbook repository, or the COSIMA Recipes repository if the issue seems to be specific to a single COSIMA Recipe notebook
+- Create a topic on the [ACCESS-Hive Forum](https://forum.access-hive.org.au). Either in the [COSIMA](https://forum.access-hive.org.au/c/cosima/29) or [Technical](https://forum.access-hive.org.au/c/technical/27) categories, depending on the nature of your problem.
+
+# How can I contribute?
+
+I am glad you asked! There is a How to Contribute Guide (or will be INSERT LINK!!)
