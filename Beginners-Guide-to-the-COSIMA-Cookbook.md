@@ -29,7 +29,7 @@ To help with this there is a COSIMA-recipes repository with lots of cool and use
 
 Follow these steps:
 
-1. Running a Jupyter Notebook on NCI systems: Read the [NCI Guide to use ARE](https://opus.nci.org.au/display/Help/3.+JupyterLab+App). LINK TO WIKI OR OTHER DOC EXPLAINING EXACTLY HOW TO CONFIGURE ARE FOR hh5 AND /g/data MOUNTS ETC
+1. Running a Jupyter Notebook on NCI systems: Read the [NCI Guide to use ARE](https://opus.nci.org.au/display/Help/3.+JupyterLab+App) and the guide to [configuring the ARE JupyterLab app for the COSIMA cookbook and recipes](https://github.com/COSIMA/cosima-cookbook/wiki/How-to-use-COSIMA-Cookbook-on-the-ARE-@-NCI)
 
 2. Learning more about how to use the COSIMA Cookbook: Read and follow the instructions in the ["How to use the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/tutorials/COSIMA_CookBook_Tutorial.html#gallery-tutorials-cosima-cookbook-tutorial-ipynb)
 
