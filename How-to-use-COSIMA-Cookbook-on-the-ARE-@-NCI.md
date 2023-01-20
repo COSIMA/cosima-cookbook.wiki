@@ -29,14 +29,9 @@ Your JupyterLab session will need to have access to a number of `/g/data` projec
 - `/g/data/hh5` which contains an environment with the `cosima-cookbook` Python library and dependencies.
 - The location of your cloned cosima-recipes repo.
 
-Specify these in the “Storage” dropdown as shown below (don't forget to also add the location of your cosima-recipes repo). 
+Specify these directories by putting `gdata/ik11+gdata/cj50+gdata/jk72+gdata/hh5+gdata/<your_project>` in the “Storage” dropdown and changing `<your_project>` to match the location of your cosima-recipes repo. 
 
 <img width="610" alt="Storage" src="https://user-images.githubusercontent.com/42455466/212197979-dc00194a-d2db-4ea8-8654-c33d1dfa996e.png">
-
-Use the dropdown menu or simply paste this text and specify `<your_project>`:
-```
-gdata/ik11+gdata/cj50+gdata/jk72+gdata/hh5+gdata/<your_project>
-```
 
 ## Setting the environment
 
