@@ -35,9 +35,9 @@ Specify these directories by putting `gdata/ik11+gdata/cj50+gdata/jk72+gdata/hh5
 
 ## Setting the environment
 
-We need to make sure that the `cosima-cookbook` library is installed in our JupyterLab session. CLEX CMS maintain an Anaconda Python environment at NCI that includes `cosima-cookbook` along with a wide variety of climate- and weather-related libraries. You can activate this environment within your JupyterLab session using the "Advanced options" to set the module directory to `/g/data/hh5/public/modules` and use the module `conda/analysis3-unstable` as shown below.
+We need to make sure that the `cosima-cookbook` library is installed in our JupyterLab session. CLEX CMS maintain an Anaconda Python environment at NCI that includes `cosima-cookbook` along with a wide variety of climate- and weather-related libraries. You can activate this environment within your JupyterLab session using the "Advanced options" to set the module directory to `/g/data/hh5/public/modules` and use the module `conda/analysis3` as shown below.
 
-<img width="613" alt="Environment" src="https://user-images.githubusercontent.com/42455466/212198175-1b1a2943-cd16-4c5b-8145-211cd39c800b.png">
+![Screen Shot 2023-01-23 at 9 19 26 am](https://user-images.githubusercontent.com/42455466/213943365-7fc2fc10-9383-4f70-84f0-137f8762e60d.png)
 
 # Have fun with the COSIMA cookbook in JupyterLab
 
