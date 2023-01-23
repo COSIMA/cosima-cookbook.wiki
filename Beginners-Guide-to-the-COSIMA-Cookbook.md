@@ -54,7 +54,3 @@ Note that most of the reasons above *are not your fault*, and we certainly want 
 
 - Create an issue in the COSIMA Cookbook repository, or the COSIMA Recipes repository if the issue seems to be specific to a single COSIMA Recipe notebook
 - Create a topic on the [ACCESS-Hive Forum](https://forum.access-hive.org.au). Either in the [COSIMA](https://forum.access-hive.org.au/c/cosima/29) or [Technical](https://forum.access-hive.org.au/c/technical/27) categories, depending on the nature of your problem.
-
-# How can I contribute?
-
-I am glad you asked! There is a How to Contribute Guide (or will be INSERT LINK!!)
