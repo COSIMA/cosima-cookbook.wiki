@@ -1,6 +1,6 @@
 # What is the COSIMA Cookbook anyway?
 
-The COSIMA Cookbook is a way to access COSIMA data using convenient and easy to use functions.
+The COSIMA Cookbook is a way to access COSIMA data hosted in NCI's GADI using convenient and easy to use functions.
 
 **IT IS SUPPOSED TO BE EASY!**
 
@@ -17,7 +17,7 @@ After those 3 commands the variable `u` should contain a dataset of zonal veloci
 
 Ok, so I said it was easy, but there are always tedious technical details that tend to trip people up.
 
-## Prerequisites
+## Pre-requisites
 
 1. An account at NCI: see the [NCI documentation for creating an account](https://opus.nci.org.au/display/Help/How+to+create+an+NCI+user+account) if you don't have one. Note you will need to join a project with a compute allocation. If you don't know what project is appropriate you will need to seek help from your local group or IT support, and if that isn't available see [Trouble-Shooting](#trouble-shooting) below
 
