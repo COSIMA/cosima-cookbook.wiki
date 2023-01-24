@@ -1,5 +1,10 @@
 The NCI provides the ability for users to start their own JupyterLab sessions on Gadi compute nodes via a web-based graphical interface called the Australian Research Environment (ARE). NCI documentation on the ARE JupyterLab app can be found [here](https://opus.nci.org.au/display/Help/3.+JupyterLab+App). Below we describe how to get started using the JupyterLab app with the COSIMA cookbook and recipes.
 
+# Connect Gadi to your GitHub account
+The first step is to connect your Gadi account to your GitHub account using SSH authentication. GitHub has a very detailed and easy to follow guide on how to do this [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh). Remember, that the SSH keys must be created in Gadi (NOT your local machine).
+
+Also note that when you test your connection between Gadi and GitHub, you may get a connection error if you are doing this from an ARE session. If this happens, access Gadi from your local machine via ssh, PuTTY, Cygwin or similar.
+
 # Clone the cosima-recipes repo
 
 If you wish to use the COSIMA recipes, you will first need to clone the [cosima-recipes Github repo](https://github.com/COSIMA/cosima-recipes) to a location that will be accessible from your JupyterLab session. ARE apps can access `/scratch` and `$HOME`, but it is a good idea to use a project directory on `/g/data/` that you have access to, .e.g.:
