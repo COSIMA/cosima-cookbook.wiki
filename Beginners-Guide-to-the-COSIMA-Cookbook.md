@@ -19,7 +19,7 @@ Ok, so I said it was easy, but there are always tedious technical details that t
 
 ## Pre-requisites
 
-1. An account at NCI: see the [NCI documentation for creating an account](https://opus.nci.org.au/display/Help/How+to+create+an+NCI+user+account) if you don't have one. Note you will need to join a project with a compute allocation. If you don't know what project is appropriate you will need to seek help from your local group or IT support, and if that isn't available see [Trouble-Shooting](#trouble-shooting) below
+1. An account at NCI: see the [NCI documentation for creating an account](https://opus.nci.org.au/display/Help/How+to+create+an+NCI+user+account) if you don't have one. Note you will need to join a project with a compute allocation. If you don't know what project is appropriate you will need to seek help from your local group or IT support, and if that isn't available see [Troubleshooting](#troubleshooting) below
 
 2. Connect to required projects: there are a number of projects that are required to access the Cookbook, the databases and the data that is indexed by the databases. The required projects are `ik11`, `cj50`, `jk72` and `hh5`. See [NCI documentation for how to connect to a project](https://opus.nci.org.au/display/Help/How+to+connect+to+a+project).
 
@@ -31,13 +31,13 @@ Follow these steps:
 
 1. Running a Jupyter Notebook on NCI systems: Read the [NCI Guide to use ARE](https://opus.nci.org.au/display/Help/3.+JupyterLab+App) and the guide to [configuring the ARE JupyterLab app for the COSIMA cookbook and recipes](https://github.com/COSIMA/cosima-cookbook/wiki/How-to-use-COSIMA-Cookbook-on-the-ARE-@-NCI)
 
-2. Learning more about how to use the COSIMA Cookbook: Read and follow the instructions in the ["How to use the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/tutorials/COSIMA_CookBook_Tutorial.html#gallery-tutorials-cosima-cookbook-tutorial-ipynb)
+2. Learning more about how to use the COSIMA Cookbook: Read and follow the instructions in the ["How to use the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/Tutorials/COSIMA_CookBook_Tutorial.html)
 
-3. Finding the data you want to analyse: Read and follow the instructions in the ["Exploring the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/tutorials/Using_Explorer_tools.html#gallery-tutorials-using-explorer-tools-ipynb). There's also an overview of ACCESS-OM2 control runs [here](https://forum.access-hive.org.au/t/access-om2-control-runs/258) and extra details on the 0.1° IAF runs [here](http://cosima.org.au/index.php/2020/07/29/data-available-0-1-1958-2018-access-om2-iaf-run/).
+3. Finding the data you want to analyse: Read and follow the instructions in the ["Exploring the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/Tutorials/Using_Explorer_tools.html). There's also an overview of ACCESS-OM2 control runs [here](https://forum.access-hive.org.au/t/access-om2-control-runs/258) and extra details on the 0.1° IAF runs [here](http://cosima.org.au/index.php/2020/07/29/data-available-0-1-1958-2018-access-om2-iaf-run/).
 
-4. Do more in-depth analysis: browse the [COSIMA Recipes Documented Examples](https://cosima-recipes.readthedocs.io/en/latest/documented_examples/index.html)
+4. Do more in-depth analysis: browse the [COSIMA Recipes Documented Examples](https://cosima-recipes.readthedocs.io/en/latest/documented_examples.html)
 
-# Trouble-shooting
+# Troubleshooting
 
 If you are finding it hard that might due to for a number of reasons:
 - we've not explained it very well
