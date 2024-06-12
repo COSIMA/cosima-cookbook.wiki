@@ -39,7 +39,7 @@ Follow these steps:
 
 # Troubleshooting
 
-If you are finding it hard that might due to for a number of reasons:
+If you are finding it hard that might due to a number of reasons:
 - we've not explained it very well
 - the docs are out of date
 - you've hit a weird corner case 
