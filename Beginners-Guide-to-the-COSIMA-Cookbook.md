@@ -21,7 +21,7 @@ Ok, so I said it was easy, but there are always tedious technical details that t
 
 1. An account at NCI: see the [NCI documentation for creating an account](https://opus.nci.org.au/display/Help/How+to+create+an+NCI+user+account) if you don't have one. Note you will need to join a project with a compute allocation. If you don't know what project is appropriate you will need to seek help from your local group or IT support, and if that isn't available see [Troubleshooting](#troubleshooting) below
 
-2. Connect to required projects: there are a number of projects that are required to access the Cookbook, the databases and the data that is indexed by the databases. The required projects are `ik11`, `cj50`, `jk72` and `hh5`. See [NCI documentation for how to connect to a project](https://opus.nci.org.au/display/Help/How+to+connect+to+a+project).
+2. Connect to required projects: there are a number of projects that are required to access the Cookbook, the databases and the data that is indexed by the databases. The required projects are `ik11`, `cj50`, and `hh5`. See [NCI documentation for how to connect to a project](https://opus.nci.org.au/display/Help/How+to+connect+to+a+project).
 
 To help with this there is a COSIMA-recipes repository with lots of cool and useful information on how to get up and running, find the data you want to load and then help with writing your excellent scientific analyses.
 
