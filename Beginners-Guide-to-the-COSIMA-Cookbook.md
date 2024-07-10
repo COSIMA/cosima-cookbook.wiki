@@ -35,7 +35,7 @@ Follow these steps:
 
 3. Finding the data you want to analyse: Read and follow the instructions in the ["Exploring the COSIMA Cookbook" tutorial](https://cosima-recipes.readthedocs.io/en/latest/Tutorials/Using_Explorer_tools.html). There's also an overview of ACCESS-OM2 control runs [here](https://forum.access-hive.org.au/t/access-om2-control-runs/258) and extra details on the 0.1° IAF runs [here](http://cosima.org.au/index.php/2020/07/29/data-available-0-1-1958-2018-access-om2-iaf-run/).
 
-4. Do more in-depth analysis: browse the [COSIMA Recipes Documented Examples](https://cosima-recipes.readthedocs.io/en/latest/documented_examples.html)
+4. Do more in-depth analysis: browse the [COSIMA Recipes Examples](https://cosima-recipes.readthedocs.io/en/latest/examples.html)
 
 # Troubleshooting
 
